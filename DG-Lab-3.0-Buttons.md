@@ -22,7 +22,7 @@ Quick notes on how to interface with the buttons supplied with the DG-Lab Coyote
 
 ## Changing the LED colours
 
-* Sending command 70 xx to 150a will cause the LEDs to light and change colour. 04 is red, 01 is off, etc.
+* Sending command 70 xx to 150a will cause the LEDs to light and change colour. 04 is red, 00 is off, etc.
 
 ## Notes
 
