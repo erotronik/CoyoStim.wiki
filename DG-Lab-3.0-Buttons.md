@@ -16,13 +16,15 @@ Quick notes on how to interface with the buttons supplied with the DG-Lab Coyote
 * Send a command which tells the button to notify us when conditions are met. Sending 50 01 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 will make the button notify us on presses and releases. You can also set the 5th byte to 01 if you want to invert push/release notifications (i.e. you get notified of a push when the button is released). You can also set the 6th byte to 01 if you want to get a notification every second the button is held.
 * You'll get a notification from 150b of 51 01 01 xx that the command was okay. The last byte is probably the battery level (64=100%)
 
-## Press events
+## Trigger events
 
-* Pushing the button will cause a notification from 150b of 5a 01 01 00, releasing 5b 01 01, longpress 5c xx...
+* Triggering (Pushing the button) will cause a notification from 150b of 5a 01 01 00, releasing 5b 01 01, longpress 5c xx...
+* The third byte is 01 for buttons and 02 for other trigger types
 
 ## Changing the LED colours
 
-* Sending command 70 xx to 150a will cause the LEDs to light and change colour. 04 is red, 00 is off, etc.
+* Sending command 70 xx to 150a will cause the LEDs to light and change colour.
+* 00 off 01 yellow 02 red 03 purple 04 blue 05 cyan 06 green 07 white
 
 ## Notes
 
