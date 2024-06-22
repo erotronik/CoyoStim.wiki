@@ -7,7 +7,7 @@ Quick notes on how to interface with the buttons supplied with the DG-Lab Coyote
 * In scanning code look for something with name matching "46L120100" and connect to it
 * Connect to service "180c"
 * Connect to characteristic "150a" for transmitting, and "150b" for receiving
-* Set up a subscription (notification) on 150b
+* Set up a subscription (notification) on 150b.  Note at least with NimBLE you need to tell the notification to respond on write (an option to the subscribe function)
 * After subscribing you'll get a notification from 150b of 53 00 xx xx xx xx xx (the xx are the last part of the button MAC)
 * You now need to send something to stop the pairing mode and flashing lights. Until you do this letting go of the button will cause it to disconnect.
 
