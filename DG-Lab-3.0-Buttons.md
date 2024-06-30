@@ -1,4 +1,4 @@
-Quick notes on how to interface with the buttons supplied with the DG-Lab Coyote Powerbox 3.0 version. These are based on experimentation in June 2024, and not the official docs which hopefully exist in the future, and they could change this at any time.
+Quick notes on how to interface with the buttons supplied with the [DG-Lab Coyote Powerbox 3.0](https://dungeon-lab.com/home.php?ref=ymqxmdh) version. These are based on experimentation in June 2024, and not the official docs which hopefully exist in the future, and they could change this at any time.
 
 ## Connection
 
